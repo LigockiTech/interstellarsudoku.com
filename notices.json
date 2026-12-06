@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "id": "rehearsal-2026-12-06",
+    "published": "2026-12-06",
+    "url": "https://interstellarsudoku.com/notices/rehearsal-2026-12-06",
+    "title": {
+      "en": "A test notice from Interstellar Sudoku",
+      "pt": "Um aviso de teste do Interstellar Sudoku"
+    },
+    "body": {
+      "en": "This is a rehearsal of how we would tell you about something important. Nothing has happened, and there is nothing you need to do.",
+      "pt": "Este é um ensaio de como avisaríamos você sobre algo importante. Nada aconteceu e você não precisa fazer nada."
+    }
+  }
+]
