@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "M96UX89237.com.interstellarsudoku.app.dev",
+          "M96UX89237.com.interstellarsudoku.app"
+        ],
+        "components": [
+          {
+            "/": "/c/*"
+          }
+        ]
+      }
+    ]
+  }
+}
