@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.interstellarsudoku.app.dev",
+      "sha256_cert_fingerprints": [
+        "FA:61:1D:9B:7E:A7:D9:CA:70:CA:12:2B:9D:EC:0B:C6:E8:B1:9D:39:4F:DA:77:B7:27:CE:9C:7D:BD:3E:E7:E6",
+        "5C:FB:62:69:62:C4:29:3A:A1:69:9A:54:E5:EE:A8:CC:48:16:79:CA:14:1C:BB:B7:7B:16:E4:9A:D7:24:63:24",
+        "51:CA:84:20:ED:56:C2:CC:93:00:B0:9A:39:DC:5A:FF:68:F2:15:54:8D:B6:BF:C5:42:D6:83:9B:23:7D:7D:D7"
+      ]
+    }
+  }
+]
